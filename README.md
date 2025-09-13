@@ -1,1 +1,0 @@
-# Neovim-New-Configuration
